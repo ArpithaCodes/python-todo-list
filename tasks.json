@@ -1,0 +1,14 @@
+[
+    {
+        "name": "python",
+        "completed": true
+    },
+    {
+        "name": "coding",
+        "completed": false
+    },
+    {
+        "name": "dsa",
+        "completed": false
+    }
+]
